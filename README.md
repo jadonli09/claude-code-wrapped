@@ -8,13 +8,21 @@ Your Claude Code usage as tap-through story cards, like Spotify Wrapped. It read
 
 ## Install
 
+### Easiest: paste this into Claude Code
+
+```text
+Install the Claude Code Wrapped skill from https://github.com/jadonli09/claude-code-wrapped by cloning it into ~/.claude/skills/claude-wrapped. Read its SKILL.md, then make my Claude Wrapped and open the page.
+```
+
+Claude clones the repo, runs the script, checks the page and opens it. It will ask before running the commands. Ask it to publish the page as a private artifact if you want a link to open on your phone.
+
+### Or clone it yourself
+
 ```bash
 git clone https://github.com/jadonli09/claude-code-wrapped ~/.claude/skills/claude-wrapped
 ```
 
 Start a new Claude Code session and ask: **"make my Claude Wrapped"**.
-
-Claude runs the script, checks the page and opens it for you. Ask it to publish the page as a private artifact if you want a link to open on your phone.
 
 ## Or run it without Claude
 
