@@ -1,0 +1,5 @@
+dist/
+data.json
+docs/
+.DS_Store
+__pycache__/
